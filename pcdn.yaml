@@ -1,0 +1,117 @@
+﻿# NAME: PCDN
+# AUTHOR: custom
+# UPDATED: 2026-03-06 00:00:00
+# DOMAIN: 15
+# DOMAIN-KEYWORD: 6
+# DOMAIN-SUFFIX: 58
+# DOMAIN-WILDCARD: 8
+# TOTAL: 87
+payload:
+  # 迅雷 / 玩客云
+  - DOMAIN-SUFFIX,onethingpcs.com
+  - DOMAIN-SUFFIX,pkoplink.com
+  - DOMAIN-SUFFIX,xycdn.com
+  - DOMAIN-SUFFIX,p2cdn.com
+  - DOMAIN-SUFFIX,xxpkg.com
+  - DOMAIN-SUFFIX,kuiniuca.com
+  - DOMAIN-SUFFIX,yfp2p.net
+  - DOMAIN-SUFFIX,yfcdn.net
+  - DOMAIN-SUFFIX,yfcloud.com
+  - DOMAIN-SUFFIX,cdnnodedns.cn
+  - DOMAIN-SUFFIX,saxysec.com
+  - DOMAIN-SUFFIX,uhabo.com
+  - DOMAIN-SUFFIX,jomodns.cn
+  - DOMAIN-SUFFIX,conf-darwin.xycdn.com
+  - DOMAIN-SUFFIX,seeds-open.xycdn.com
+  - DOMAIN-SUFFIX,sd-gl.xycdn.com
+  - DOMAIN-SUFFIX,stun.yfp2p.net
+  - DOMAIN-SUFFIX,ttxyajs.data.kuiniuca.com
+  - DOMAIN-SUFFIX,sdk1xyajs.data.kuiniuca.com
+  - DOMAIN-SUFFIX,xyp-n.kuiniuca.com
+
+  # QQ / 腾讯
+  - DOMAIN-SUFFIX,p2p.qq.com
+  - DOMAIN-SUFFIX,p2ptun.qq.com
+  - DOMAIN-SUFFIX,tp2p.kg.qq.com
+  - DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
+  - DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
+  - DOMAIN-SUFFIX,musicstun.p2p.qq.com
+  - DOMAIN-SUFFIX,stun-a1.qq.com
+  - DOMAIN-SUFFIX,stun.qqlive.qq.com
+  - DOMAIN-SUFFIX,signal.qvb.qcloud.com
+  - DOMAIN-SUFFIX,stun.qvb.qcloud.com
+  - DOMAIN-WILDCARD,stun*.qvb.qcloud.com
+
+  # 斗鱼
+  - DOMAIN-SUFFIX,dyp2p-ali.douyucdn.cn
+  - DOMAIN-SUFFIX,dyp2p-hw.douyucdn.cn
+  - DOMAIN-SUFFIX,p2p-ali.douyucdn.cn
+  - DOMAIN-SUFFIX,p2pchunk-hw.douyucdn.cn
+  - DOMAIN-SUFFIX,p2pchunk-table.douyucdn.cn
+  - DOMAIN-SUFFIX,p2pchunk-ws.douyucdn.cn
+  - DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn
+  - DOMAIN-SUFFIX,p2plive-ali.douyucdn.cn
+  - DOMAIN-SUFFIX,p2plive-ws.douyucdn.cn
+  - DOMAIN-SUFFIX,p2plog.douyucdn.cn
+  - DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
+  - DOMAIN,stun.douyucdn.cn
+  - DOMAIN,stun1.douyucdn.cn
+  - DOMAIN-WILDCARD,p2p-*.douyucdn.cn
+  - DOMAIN-WILDCARD,p2pchunk-*.douyucdn.cn
+  - DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn
+  - DOMAIN-WILDCARD,p2plive-*.douyucdn.cn
+  - DOMAIN-WILDCARD,stun*.douyucdn.cn
+
+  # 虎牙
+  - DOMAIN-SUFFIX,p2p.huya.com
+  - DOMAIN-WILDCARD,*.p2p.huya.com
+  - DOMAIN,fileserverpcdn.cdn.huya.com
+  - DOMAIN,qn-fileserverpcdn.cdn.huya.com
+  - DOMAIN,qn-hydlpcdn.cdn.huya.com
+  - DOMAIN,xy-fileserverpcdn.cdn.huya.com
+
+  # 快手 / 快手直播
+  - DOMAIN-SUFFIX,pcdn.yximgs.com
+  - DOMAIN-SUFFIX,vcloud.ks-live.com
+  - DOMAIN,slb-p2p.vcloud.ks-live.com
+  - DOMAIN,config-p2p-1.vcloud.ks-live.com
+  - DOMAIN,config-p2p-2.vcloud.ks-live.com
+  - DOMAIN,yximgs-webrtc.liveplay.myqcloud.com
+  - DOMAIN,yximds-webrtc.liveplay.myqcloud.com
+  - DOMAIN-KEYWORD,-p2p.pull.yximgs.com
+  - DOMAIN-KEYWORD,-p2p-v2.pull.yximgs.com
+  - DOMAIN-KEYWORD,-p2p.pull.video-voip.com
+  - DOMAIN-KEYWORD,-p2p.pull.live-voip.com
+
+  # 芒果 TV / 湖南广电
+  - DOMAIN-SUFFIX,stun.hitv.com
+
+  # 搜狐
+  - DOMAIN-SUFFIX,p2p.tracker.tv.sohu.com
+
+  # 哔哩哔哩
+  - DOMAIN-SUFFIX,mcdn.bilivideo.cn
+  - DOMAIN-SUFFIX,mcdn.bilivideo.com
+  - DOMAIN,upos-sz-302ppio.bilivideo.com
+  - DOMAIN,upos-sz-302kodo.bilivideo.com
+  - DOMAIN,qn-cdnfile1pcdn.msstatic.com
+  - DOMAIN,livewebbs2pcdn.msstatic.com
+  - DOMAIN-KEYWORD,-pcdn-.biliapi.net
+  - DOMAIN-KEYWORD,-p2p-.chat.bilibili.com
+  - DOMAIN-WILDCARD,stun*.chat.bilibili.com
+
+  # 爱奇艺
+  - DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com
+
+  # 喜马拉雅
+  - DOMAIN-SUFFIX,pcdn.xmcdn.com
+
+  # PPIO / 其他平台
+  - DOMAIN-SUFFIX,ppio.cloud
+  - DOMAIN-SUFFIX,nexusedgeio.com
+  - DOMAIN-SUFFIX,bsccdn.net
+  - DOMAIN-SUFFIX,gjfzpt.cn
+  - DOMAIN-SUFFIX,ietheivaicai.com
+  - DOMAIN-SUFFIX,szbdyd.com
+  - DOMAIN-SUFFIX,tianwenca.com
+  - DOMAIN-SUFFIX,v1d.szbdyd.com
